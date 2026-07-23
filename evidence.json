@@ -1,0 +1,21 @@
+{
+  "query": "How does the AI Act define a serious criminal offence for real-time biometric identification?",
+  "gold_evidence": "The act defines it as a crime punishable by at least four years in prison.",
+  "gold_source": "podcast",
+  "winning_config": "recursive-1000",
+  "top_hit": {
+    "source": "podcast",
+    "chunk_id": "podcast-recursive1000-7",
+    "text": "It's a huge relief for them. It also bans biometric categorization used to deduce sensitive things like race, political opinions, or sexual orientation. OK, but let's get to the one everyone is actually worried about. Walking down the street, facial recognition, the cameras on the land posts, is real-time remote biometric identification banned or not? It is, mostly banned. The default answer is no for law enforcement in public spaces, but there are three very specific exceptions. There are always exceptions. There are, but they're tight. Police can use it to search for victims like in a kidnapping or trafficking case. OK. They can use it to prevent a specific imminent threat to life, or a terrorist attack, or they can use it to identify a suspect of a serious criminal offense. And who defines serious? Are we talking about a stolen bike here? No, no. The act defines it as a crime punishable by at least four years in prison. So murder, rape, armed robbery, got it.",
+    "rank": 1,
+    "score": 0.1631
+  },
+  "failing_config": "recursive-500",
+  "failing_top_hit": {
+    "source": "podcast",
+    "chunk_id": "podcast-recursive500-16",
+    "text": "OK, but let's get to the one everyone is actually worried about. Walking down the street, facial recognition, the cameras on the land posts, is real-time remote biometric identification banned or not? It is, mostly banned. The default answer is no for law enforcement in public spaces, but there are three very specific exceptions. There are always exceptions. There are, but they're tight. Police can use it to search for victims like in a kidnapping or trafficking case. OK.",
+    "rank": 1,
+    "score": 0.1606
+  }
+}

@@ -1,0 +1,7 @@
+strategy,n_chunks,top1_source,top1_score,grounded@3,found_at_rank,pdf_in_top3
+fixed-500,338,podcast,0.1558,False,,2
+fixed-1000,169,podcast,0.1472,True,1.0,2
+fixed-2000,85,pdf,0.1234,True,2.0,2
+recursive-500,477,podcast,0.1606,False,,2
+recursive-1000,234,podcast,0.1631,True,1.0,2
+recursive-2000,117,pdf,0.1215,True,2.0,2

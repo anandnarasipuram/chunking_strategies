@@ -1,0 +1,453 @@
+[0000.00 -> 0001.44] Welcome back to The Deep Dive.
+[0002.24 -> 0004.40] Today we aren't just reading the news.
+[0004.40 -> 0009.04] We are looking at, well, the rule book for the next century of human history.
+[0009.04 -> 0010.64] That sounds a little hyperbolic.
+[0010.64 -> 0013.36] I know it sounds hyperbolic, but looking at this stack of documents,
+[0013.36 -> 0014.40] I really don't think it is.
+[0014.96 -> 0019.84] We are tackling regulation, EU, 2024, 1689.
+[0019.84 -> 0024.88] Or as your friends in the tech industry, probably call it with a mix of fear and respect
+[0025.36 -> 0026.56] the AI Act.
+[0026.56 -> 0027.92] Right, the AI Act.
+[0027.92 -> 0033.52] It's huge, it's dense, and it is officially the world's first comprehensive legal framework
+[0033.52 -> 0034.64] for artificial intelligence.
+[0035.60 -> 0037.20] But here's my worry right off the bat.
+[0037.20 -> 0041.92] When we talk about regulation, people tend to picture dusty binders and bureaucrats stamping forms.
+[0042.56 -> 0046.24] But this is about whether a robot can decide if you go to jail,
+[0046.24 -> 0050.88] or if you get that loan for your house, or if your boss can track your facial expressions
+[0050.88 -> 0051.84] during a Zoom meeting.
+[0051.84 -> 0053.36] That's the perfect way to frame it.
+[0053.36 -> 0057.84] This isn't just about compliance, it's about the boundary between human agency and algorithmic
+[0057.84 -> 0058.48] control.
+[0058.48 -> 0061.12] The EU is trying to thread a very tiny needle here.
+[0061.12 -> 0066.56] They want to create trustworthy AI, so people actually feel safe using it
+[0066.56 -> 0070.16] without accidentally strangling the innovation that drives the economy.
+[0070.16 -> 0072.32] Which is the classic European dilemma, right?
+[0072.32 -> 0073.92] Safety versus speed.
+[0073.92 -> 0075.52] So, what's the strategy here?
+[0075.52 -> 0079.60] Is this just a blanket set of rules for every piece of code?
+[0079.60 -> 0081.52] Or are they like picking their battle?
+[0081.52 -> 0083.84] Oh, they are definitely picking their battles.
+[0083.84 -> 0087.44] The core philosophy is what they call a risk-based approach.
+[0087.44 -> 0088.48] A risk-based approach.
+[0088.48 -> 0090.24] Yeah, imagine a pyramid.
+[0090.24 -> 0093.84] At the bottom you have low-risk stuff spam filters, video games,
+[0093.84 -> 0095.44] the law barely touches those.
+[0095.92 -> 0100.72] But as you climb the pyramid, the risk to our fundamental rights gets higher.
+[0100.72 -> 0101.92] And the rules get tighter.
+[0101.92 -> 0103.84] Exactly, until you reach the very top.
+[0103.84 -> 0105.20] Where I assume the answer is just no.
+[0105.20 -> 0106.16] Exactly.
+[0106.16 -> 0108.16] The unacceptable risk zone.
+[0108.16 -> 0111.04] But before we get there, we need to address the elephant in the room.
+[0111.76 -> 0113.44] You mentioned European dilemma.
+[0113.44 -> 0117.44] A lot of our listeners are in Silicon Valley or Tel Aviv or London.
+[0117.44 -> 0120.24] If I'm sitting in a coffee shop in San Francisco coding an app,
+[0120.24 -> 0122.24] why do I care what Brussels thinks?
+[0122.24 -> 0124.24] Yeah, isn't this just a European problem?
+[0124.24 -> 0125.04] Not at all.
+[0125.04 -> 0127.84] And this is crucial for anyone building tech today.
+[0127.84 -> 0131.04] The scope of this law is it's extraterritorial.
+[0131.04 -> 0131.68] Okay.
+[0131.68 -> 0135.20] It applies to you if you place a system on the EU market, obviously.
+[0135.76 -> 0137.60] But, and here's the kicker.
+[0137.68 -> 0140.96] It also applies if you're located completely outside the EU.
+[0141.44 -> 0144.64] But the output of your system is used within the EU.
+[0144.64 -> 0145.20] Wait, wait.
+[0145.20 -> 0146.32] Let me get my head around that.
+[0146.32 -> 0147.84] So if my server is in California,
+[0147.84 -> 0150.24] and my algorithm processes data there,
+[0150.24 -> 0153.76] but it spits out a credit score for a guy in Berlin, I'm on the hook.
+[0153.76 -> 0155.12] You're fully on the hook.
+[0155.12 -> 0159.04] You can't just offshore your servers to avoid these safety standards.
+[0159.04 -> 0161.60] If the impact hits a European citizen,
+[0161.60 -> 0163.28] the European rules apply.
+[0163.28 -> 0163.84] Wow.
+[0163.84 -> 0167.20] It's designed to prevent what we call regulatory arbitrage.
+[0167.28 -> 0171.20] Basically running to a digital tax haven to avoid safety laws.
+[0171.20 -> 0173.20] Okay, that definitely grabs the attention.
+[0173.20 -> 0176.16] So we're all playing by these rules if we want to sell to Europe.
+[0176.16 -> 0177.28] Let's go back to that pyramid.
+[0177.28 -> 0178.24] Let's start at the top.
+[0178.24 -> 0178.48] Yeah.
+[0178.48 -> 0179.68] The unacceptable risks.
+[0179.68 -> 0179.92] Yeah.
+[0179.92 -> 0182.08] The stuff that is just flat out banned.
+[0182.08 -> 0183.68] What are the absolute red lines?
+[0183.68 -> 0185.84] These are the practices that the EU decided
+[0185.84 -> 0188.96] are simply incompatible with fundamental rights.
+[0189.60 -> 0191.36] Article five lists them.
+[0191.36 -> 0194.16] The first big bucket is manipulative techniques.
+[0194.16 -> 0194.64] Okay.
+[0194.64 -> 0197.68] This bans AI that uses subliminal techniques,
+[0197.68 -> 0199.84] things you can't consciously perceive,
+[0199.84 -> 0202.88] or that exploits vulnerabilities to distort behavior.
+[0202.88 -> 0203.20] Well, hold on.
+[0203.20 -> 0205.04] Let me play devil's advocate for a second.
+[0205.04 -> 0206.64] Isn't that just advertising?
+[0207.44 -> 0208.16] Well, that's not-
+[0208.16 -> 0212.08] I mean, every marketing algorithm exploits my vulnerability for late-night snacking.
+[0212.08 -> 0212.24] Yeah.
+[0212.24 -> 0215.28] So where's the line between persuasive and illegal?
+[0215.28 -> 0215.60] Right.
+[0215.60 -> 0217.04] That's the million dollar question.
+[0217.04 -> 0219.92] The text specifies that it has to be a technique that
+[0219.92 -> 0222.80] materially distorts behavior in a way that causes
+[0222.80 -> 0225.12] or is likely to cause significant harm.
+[0225.76 -> 0226.56] Okay, harm.
+[0226.56 -> 0227.28] Yes.
+[0227.28 -> 0230.40] So an ad making you buy chips is probably fine.
+[0230.40 -> 0232.64] An algorithm detecting that a teenager is depressed
+[0232.64 -> 0235.68] and then bombarding them with content that encourages self-harm.
+[0235.68 -> 0236.72] That is banned.
+[0236.72 -> 0240.56] It's about exploitation of age, disability, or social situation.
+[0240.56 -> 0241.92] Okay, that distinction makes sense.
+[0241.92 -> 0242.72] Harm is the key.
+[0243.44 -> 0245.28] What about the social scoring ban?
+[0245.28 -> 0247.76] I feel like we hear about this in the context of other countries,
+[0247.76 -> 0250.08] but is that really a threat here?
+[0250.08 -> 0251.76] It's a preemptive strike.
+[0251.76 -> 0255.28] The act ban systems that evaluate people over time
+[0255.28 -> 0258.32] based on social behavior or personality traits if-
+[0258.32 -> 0262.16] and this is important- it leads to detrimental treatment
+[0262.16 -> 0263.68] in unrelated contexts.
+[0264.16 -> 0265.28] Define unrelated.
+[0266.08 -> 0269.04] Because my credit score determines if I get a car loan.
+[0269.76 -> 0270.96] Is that social scoring?
+[0271.76 -> 0274.32] No, because a credit score is specifically related
+[0274.32 -> 0276.08] to your financial reliability.
+[0276.08 -> 0279.36] Social scoring would be if you got denied that car loan because the AI
+[0279.36 -> 0282.48] saw you were j-walking last week or because you post rude comments
+[0282.48 -> 0283.44] on social media.
+[0283.44 -> 0283.76] Got it.
+[0284.56 -> 0286.72] It prevents that black mirror scenario
+[0286.72 -> 0290.80] where a single universal score dictates your access to society.
+[0290.80 -> 0292.00] That exact scenario.
+[0292.00 -> 0294.72] Speaking of black mirror, let's talk about policing.
+[0294.72 -> 0297.44] I saw a predictive policing on the band list.
+[0297.44 -> 0300.48] Does this mean the police can't use data to see where crimes are happening?
+[0300.48 -> 0303.04] They can still use data to map crime, hot spots,
+[0303.04 -> 0306.32] like burglaries happen on the street on Fridays?
+[0306.32 -> 0307.52] That's objective.
+[0307.52 -> 0311.84] What they cannot do is use AI to assess the risk of you,
+[0311.84 -> 0317.28] specifically committing a crime based solely on profiling or personality traits.
+[0317.28 -> 0320.72] So no pre-crime division arresting people because they have a criminal personality?
+[0320.72 -> 0321.44] Exactly.
+[0321.44 -> 0326.24] You can assess a person based on facts, past convictions, evidence,
+[0326.24 -> 0329.68] but you can't use an algorithm to guess their future behavior
+[0329.68 -> 0331.84] based on a psychological profile.
+[0331.84 -> 0333.52] That feels like a crucial protection.
+[0333.52 -> 0335.92] But the one that really caught my eye
+[0336.00 -> 0341.28] and frankly confused me a bit was the stance on emotion recognition.
+[0341.84 -> 0344.08] I saw his band in workplaces and schools.
+[0344.08 -> 0344.72] Yes.
+[0344.72 -> 0346.16] This is a fascinating one.
+[0346.16 -> 0348.32] But hold on, if I'm a teacher,
+[0348.32 -> 0352.80] wouldn't I want a tool that tells me if a student is confused or bored or anxious?
+[0353.36 -> 0354.24] Why ban that?
+[0354.24 -> 0354.96] Two reasons.
+[0354.96 -> 0356.32] First, the science is shaky.
+[0356.32 -> 0359.12] A lot of experts argue that inferring complex internal states
+[0359.12 -> 0362.16] from facial muscle movements is pseudo-science.
+[0362.16 -> 0362.40] Right.
+[0362.40 -> 0363.68] A frownless noise mean you're angry.
+[0363.68 -> 0364.24] Exactly.
+[0364.24 -> 0365.28] I might just be focusing.
+[0365.28 -> 0366.72] But second and more importantly,
+[0366.72 -> 0368.24] it's about the power dynamic.
+[0368.24 -> 0369.84] In a school or a workplace,
+[0369.84 -> 0371.12] you can't just walk away.
+[0371.12 -> 0372.72] You're a captive audience.
+[0372.72 -> 0375.28] If an AI starts flagging you as disengaged
+[0375.28 -> 0377.52] because you aren't smiling enough,
+[0377.52 -> 0379.12] that forces you to perform emotions
+[0379.12 -> 0380.88] just to keep your job or your grade.
+[0380.88 -> 0383.04] It becomes a compliance test for your face.
+[0383.04 -> 0386.24] I can see why call center workers would throw a party for that ban.
+[0386.24 -> 0387.92] It's a huge relief for them.
+[0387.92 -> 0390.32] It also bans biometric categorization
+[0390.32 -> 0392.08] used to deduce sensitive things
+[0392.08 -> 0393.60] like race, political opinions,
+[0393.60 -> 0395.04] or sexual orientation.
+[0395.12 -> 0398.08] OK, but let's get to the one everyone is actually worried about.
+[0398.08 -> 0401.12] Walking down the street, facial recognition,
+[0401.12 -> 0402.88] the cameras on the land posts,
+[0402.88 -> 0407.36] is real-time remote biometric identification banned or not?
+[0407.36 -> 0409.04] It is, mostly banned.
+[0409.04 -> 0412.80] The default answer is no for law enforcement in public spaces,
+[0412.80 -> 0415.68] but there are three very specific exceptions.
+[0415.68 -> 0416.72] There are always exceptions.
+[0416.72 -> 0418.40] There are, but they're tight.
+[0418.40 -> 0420.32] Police can use it to search for victims
+[0420.32 -> 0422.16] like in a kidnapping or trafficking case.
+[0422.16 -> 0422.64] OK.
+[0422.64 -> 0424.64] They can use it to prevent a specific
+[0424.64 -> 0427.36] imminent threat to life, or a terrorist attack,
+[0427.36 -> 0429.92] or they can use it to identify a suspect
+[0429.92 -> 0431.76] of a serious criminal offense.
+[0431.76 -> 0433.28] And who defines serious?
+[0433.28 -> 0435.20] Are we talking about a stolen bike here?
+[0435.20 -> 0435.76] No, no.
+[0435.76 -> 0440.00] The act defines it as a crime punishable by at least four years
+[0440.00 -> 0440.64] in prison.
+[0440.64 -> 0443.84] So murder, rape, armed robbery,
+[0443.84 -> 0444.56] got it.
+[0444.56 -> 0447.68] And crucially, the police can't just flip the switch.
+[0447.68 -> 0449.84] They need judicial authorization.
+[0449.84 -> 0451.60] A judge has to sign off on it,
+[0451.60 -> 0454.08] limiting it to a specific time and place.
+[0454.16 -> 0455.68] So it's like a digital warrant.
+[0455.68 -> 0457.52] In theory, yes.
+[0457.52 -> 0460.96] In a dire emergency, like an active terrorist threat,
+[0460.96 -> 0464.16] they can turn it on and then ask for permission within 24 hours.
+[0464.16 -> 0466.08] But if the judge says no,
+[0466.08 -> 0467.92] they have to delete all the data immediately.
+[0467.92 -> 0468.32] OK.
+[0468.32 -> 0469.76] So that's the banned list.
+[0469.76 -> 0472.32] Let's move down the pyramid to the high-risk zone.
+[0472.32 -> 0475.36] So the stuff isn't banned, but it's heavily regulated.
+[0475.36 -> 0477.84] And looking at the list, education, employment,
+[0477.84 -> 0480.00] justice, health care,
+[0480.00 -> 0482.64] it feels like they just listed all the important stuff.
+[0482.72 -> 0484.00] That is exactly what they did.
+[0484.00 -> 0485.84] Think of these as gatekeeper moments.
+[0485.84 -> 0486.80] Gatekeeper moments.
+[0486.80 -> 0489.04] These are the points in your life where a decision determines
+[0489.04 -> 0490.32] your future trajectory.
+[0490.32 -> 0491.68] Do you get into university?
+[0491.68 -> 0492.48] Do you get the job?
+[0492.48 -> 0493.28] Do you get alone?
+[0493.28 -> 0494.24] Do you go to prison?
+[0494.24 -> 0496.08] So if a system is making those decisions
+[0496.08 -> 0497.84] or helping a human make them,
+[0497.84 -> 0499.52] it's automatically high-risk.
+[0499.52 -> 0500.24] Correct.
+[0500.24 -> 0503.28] And that label brings a mountain of homework for the developer.
+[0503.28 -> 0504.72] I notice there's a way out, though.
+[0505.28 -> 0508.08] The text mentions a,
+[0508.08 -> 0510.96] and excuse the legal derogation,
+[0511.04 -> 0512.00] basically a loophole.
+[0512.00 -> 0512.80] Uh-huh.
+[0512.80 -> 0513.92] If I'm a developer,
+[0513.92 -> 0514.64] can't I just say,
+[0514.64 -> 0516.88] oh, my AI is just doing a minor task.
+[0516.88 -> 0518.64] It's not making the final decision
+[0518.64 -> 0519.92] and skip all the rules.
+[0519.92 -> 0520.96] You can try,
+[0520.96 -> 0523.12] but the bar is higher than you might think.
+[0523.12 -> 0524.32] The exception applies
+[0524.32 -> 0527.20] if the AI doesn't materially influence the outcome.
+[0527.20 -> 0528.80] So what does that mean in practice?
+[0528.80 -> 0531.28] So if your AI is just organizing resumes
+[0531.28 -> 0533.52] into folders alphabetically, that's fine.
+[0533.52 -> 0534.80] But if it's ranking them,
+[0534.80 -> 0535.76] that's high-risk.
+[0535.76 -> 0536.80] And there's a hard rule.
+[0537.60 -> 0539.92] If the system involves profiling people,
+[0539.92 -> 0541.36] it is always high-risk.
+[0541.36 -> 0542.40] No loopholes there.
+[0542.40 -> 0544.24] OK, so let's say I accept my fate.
+[0544.24 -> 0546.64] I'm building a high-risk AI for a bank.
+[0546.64 -> 0548.24] What do I actually have to do?
+[0548.24 -> 0550.16] First, you have to look at your data.
+[0550.16 -> 0553.28] The act requires high-quality data governance.
+[0553.28 -> 0556.48] The text actually says data should be free of errors.
+[0556.48 -> 0557.60] Free of errors, come on.
+[0557.60 -> 0558.72] That's impossible.
+[0558.72 -> 0560.48] No data set on earth is perfect.
+[0560.48 -> 0562.96] It's an incredibly high-standard,
+[0562.96 -> 0564.40] likely aspirational.
+[0564.40 -> 0566.56] But the intent is to force developers
+[0566.56 -> 0568.32] to actually curate their data,
+[0568.32 -> 0570.80] not just scrape the internet and hope for the best.
+[0570.80 -> 0571.44] Right.
+[0571.44 -> 0574.24] And there's a really interesting paradox here regarding bias.
+[0574.24 -> 0574.72] Which is.
+[0574.72 -> 0578.48] Usually, European law, the GEPR,
+[0578.48 -> 0581.44] hates it when you process sensitive data like race
+[0581.44 -> 0583.52] or ethnicity is generally forbidden.
+[0583.52 -> 0584.32] Sure.
+[0584.32 -> 0586.80] But the AI Act says, wait.
+[0586.80 -> 0588.80] If you want to check if your AI is racist,
+[0588.80 -> 0590.48] you need data on race.
+[0590.48 -> 0592.48] So it creates a specific exception
+[0592.48 -> 0594.48] allowing you to process that sensitive data
+[0594.48 -> 0598.24] if it is strictly necessary to detect and correct bias.
+[0598.24 -> 0600.16] So you have to violate privacy a little bit
+[0600.16 -> 0601.20] to ensure fairness.
+[0601.20 -> 0602.64] In a very controlled way, yes.
+[0602.64 -> 0604.48] You also have to create transparency.
+[0604.48 -> 0606.64] You can't just sell a black box to the bank.
+[0606.64 -> 0608.48] You have to explain how it works
+[0608.48 -> 0611.20] so the human operator can understand the output.
+[0611.20 -> 0613.92] And this leads to my favorite and most skeptical part
+[0613.92 -> 0615.28] of the document.
+[0615.28 -> 0616.08] Human oversight.
+[0616.08 -> 0617.04] Ah.
+[0617.04 -> 0619.36] The law says a human must be able to intervene
+[0619.36 -> 0621.36] or hit a stop button.
+[0621.36 -> 0623.20] But be real with me here.
+[0623.20 -> 0625.60] If a super-advanced AI says,
+[0625.60 -> 0627.52] this loan application looks fine.
+[0627.52 -> 0629.92] But my 10,000 data points say he will default
+[0629.92 -> 0631.84] with 99% certainty.
+[0631.84 -> 0634.08] Is a human loan officer really going to say,
+[0634.08 -> 0635.60] nah, I trust my gut.
+[0635.60 -> 0638.24] This is the massive psychological hurdle.
+[0638.24 -> 0640.24] We call it automation bias.
+[0640.24 -> 0643.20] We tend to trust the machine because it looks objective.
+[0643.20 -> 0645.12] The Act requires human oversight.
+[0645.12 -> 0647.28] But it doesn't solve the problem of human laziness
+[0647.28 -> 0649.92] or human timidity in the face of a complex algorithm.
+[0649.92 -> 0650.32] Right.
+[0650.32 -> 0651.92] The law says the human is in charge
+[0651.92 -> 0654.40] but physics and psychology might disagree.
+[0655.04 -> 0656.72] Now speaking of complex algorithms,
+[0656.72 -> 0658.96] we have to talk about the big shift.
+[0658.96 -> 0660.56] When this law was first being written,
+[0660.56 -> 0661.84] chat GPT didn't exist.
+[0661.84 -> 0662.24] Right.
+[0662.24 -> 0664.40] Then boom, generative AI explodes.
+[0664.40 -> 0666.48] How did the EU scramble to cover things
+[0666.48 -> 0668.48] like GPT-4 or Gemini?
+[0668.48 -> 0669.84] They added a whole new section
+[0669.84 -> 0672.16] for general-purpose AI models or GPAI.
+[0672.16 -> 0672.56] GPAI.
+[0672.56 -> 0674.64] These are the engines that can do a thousand different things.
+[0674.64 -> 0676.96] They realized they couldn't just regulate the use case
+[0676.96 -> 0678.08] because the people building the engine
+[0678.08 -> 0680.00] have no idea how it will be used.
+[0680.00 -> 0683.36] So how did they distinguish between a small open-source model
+[0683.36 -> 0685.92] and a, you know, digital god?
+[0685.92 -> 0686.96] Computing power.
+[0686.96 -> 0689.12] They set a threshold based on FLOPs
+[0689.12 -> 0690.56] floating point operations.
+[0690.56 -> 0693.92] The magic number is 10 to the power of 25 FLOPs.
+[0693.92 -> 0694.56] Okay.
+[0694.56 -> 0695.84] 10 to the 25th.
+[0695.84 -> 0697.04] contextualize that for us.
+[0697.04 -> 0698.72] Is that a lot?
+[0698.72 -> 0700.40] It is an astronomical amount.
+[0700.40 -> 0701.52] To give you a rough idea,
+[0701.52 -> 0703.68] imagine thousands of high-end TPUs
+[0703.68 -> 0705.92] running at full capacity for months.
+[0705.92 -> 0707.52] We are talking about the computing power
+[0707.52 -> 0709.44] equivalent to millions of laptops
+[0709.44 -> 0710.88] running nonstop for years.
+[0710.88 -> 0711.68] Wow.
+[0711.68 -> 0714.56] Currently only the absolute titans of the industry,
+[0714.56 -> 0717.12] the GPT-4s of the world hit that threshold.
+[0717.12 -> 0719.52] So if you're big enough to hit that number, what happens?
+[0719.52 -> 0722.56] You are presumed to carry systemic risk.
+[0722.56 -> 0726.32] The EU is effectively saying your model is so powerful,
+[0726.32 -> 0728.24] it could accidentally crash the stock market,
+[0728.24 -> 0730.16] help build a biological weapon,
+[0730.16 -> 0732.40] or facilitate cyber attacks at scale.
+[0732.40 -> 0733.52] So you get extra rules.
+[0733.52 -> 0735.04] You get a lot of extra rules.
+[0735.04 -> 0737.28] Red teaming, which is basically hiring hackers
+[0737.28 -> 0739.60] to break it, systemic risk assessment,
+[0739.60 -> 0741.52] and serious cybersecurity requirements.
+[0741.52 -> 0743.60] It sounds like they're treating the model itself
+[0743.60 -> 0745.44] like a nuclear power plant.
+[0745.44 -> 0747.36] That's a fair comparison.
+[0747.36 -> 0750.32] And for everyone else, the models below that threshold,
+[0750.32 -> 0754.08] the main rules are about transparency and copyright.
+[0754.08 -> 0756.08] You have to publish a detailed summary
+[0756.08 -> 0757.84] of what you trained your model on,
+[0757.84 -> 0759.52] which I imagine the artists and writers
+[0759.52 -> 0761.40] of the world are cheering for.
+[0761.40 -> 0763.44] Finally, tell us if you ate our work.
+[0763.44 -> 0764.40] Precisely.
+[0764.40 -> 0767.28] It gives creators the visibility they've been demanding.
+[0767.28 -> 0769.12] There's also a bit here about deepfakes.
+[0769.12 -> 0771.00] Transparency seems to be the theme.
+[0771.00 -> 0772.52] It is. The rule is simple.
+[0772.52 -> 0774.16] If it's fake, say it's fake.
+[0774.16 -> 0777.04] If an AI generates a video of a real person,
+[0777.04 -> 0778.52] it must be labeled.
+[0778.52 -> 0780.08] If a chatbot is talking to you,
+[0780.08 -> 0781.64] it has to tell you it's a machine,
+[0781.64 -> 0782.92] unless it's obvious.
+[0782.92 -> 0785.48] So no more pretending to be a human customer service
+[0785.48 -> 0786.44] the agent named Sarah.
+[0786.44 -> 0790.08] No more Sarah's unless Sarah admits she runs on silica.
+[0790.08 -> 0792.00] All right, we have covered the bands.
+[0792.00 -> 0794.72] I was heavy lifting in the rules for the big brains.
+[0794.72 -> 0796.60] But I want to zoom out to the business perspective.
+[0796.60 -> 0800.52] The criticism we always hear is that Europe regulates
+[0800.52 -> 0802.52] while America innovates.
+[0802.52 -> 0803.92] If I'm a startup founder,
+[0803.92 -> 0806.40] and I see this mountain of compliance,
+[0806.40 -> 0808.12] why wouldn't I just move to Texas?
+[0808.12 -> 0810.96] Is there anything in this act that actually helps me?
+[0810.96 -> 0812.36] It's a valid fear.
+[0812.36 -> 0814.76] The Brussels effect where EU regulations
+[0814.76 -> 0816.28] sets the global standard
+[0816.28 -> 0819.08] can also look like an innovation break.
+[0819.08 -> 0822.80] But the act tries to counter this with regulatory sandboxes.
+[0822.80 -> 0824.20] I love the term sandbox.
+[0824.20 -> 0826.24] But what does it actually mean legally?
+[0826.24 -> 0828.20] Is it just a meeting room with free coffee?
+[0828.20 -> 0829.56] It's a legal safe zone.
+[0829.56 -> 0831.92] Member states have to set these up.
+[0831.92 -> 0834.44] It allows startups to develop and test their AI
+[0834.44 -> 0835.76] before it hits the market,
+[0835.76 -> 0837.64] under the supervision of regulators,
+[0837.64 -> 0839.52] without the fear of getting fined.
+[0839.52 -> 0841.64] It's meant to be a dialogue, not a crackdown.
+[0841.64 -> 0843.72] Okay, that helps the development phase.
+[0843.72 -> 0844.56] Yeah.
+[0844.56 -> 0846.28] But what about testing in the real world?
+[0846.28 -> 0848.20] Because a lab is not the real world.
+[0848.20 -> 0850.40] The act does allow real world testing,
+[0850.40 -> 0851.88] but the logistics are tricky.
+[0851.88 -> 0853.84] You can test your AI on the streets,
+[0853.84 -> 0857.04] but you generally need informed consent from the subjects.
+[0857.04 -> 0857.88] Inform consent.
+[0857.88 -> 0860.28] So if I'm testing a camera in a train station,
+[0860.28 -> 0862.84] I need to get every commuter to sign a waiver.
+[0862.84 -> 0864.32] That sounds impossible.
+[0864.32 -> 0866.64] It is incredibly difficult for public spaces,
+[0866.64 -> 0869.16] which effectively limits that kind of testing.
+[0869.16 -> 0872.00] But for testing, say, a medical diagnostic tool
+[0872.00 -> 0873.44] with volunteer patients,
+[0873.44 -> 0877.16] it provides a clear legal pathway that didn't exist before.
+[0877.16 -> 0881.40] So it's a mixed bag, better clarity, but high barriers.
+[0881.40 -> 0883.16] And we have to remember the EU is betting
+[0883.16 -> 0885.44] that trust is a product feature.
+[0885.44 -> 0888.40] The theory is that people will eventually refuse
+[0888.40 -> 0891.24] to use Cowboy AI from unregulated markets
+[0891.24 -> 0893.12] because they don't want their data stolen
+[0893.12 -> 0894.76] or their faces scanned.
+[0894.76 -> 0897.16] So they believe regulation will actually create
+[0897.16 -> 0899.92] a sustainable market, not kill it.
+[0899.92 -> 0901.56] That is the gamble.
+[0901.56 -> 0904.44] Trust as the ultimate competitive advantage.
+[0904.44 -> 0905.88] It's a bold experiment.
+[0905.88 -> 0906.88] We're running out of time,
+[0906.88 -> 0907.88] but I want to leave our listeners
+[0907.88 -> 0911.16] with one final slightly uncomfortable thought to chew on.
+[0911.16 -> 0913.28] We talked about Article 14 human oversight.
+[0913.28 -> 0914.40] The human in the loop.
+[0914.40 -> 0915.32] Right.
+[0915.32 -> 0917.52] But as we look at this act,
+[0917.52 -> 0920.56] I can't help but wonder if we're legislating a fantasy.
+[0920.56 -> 0922.68] We're building systems that process information
+[0922.68 -> 0925.72] a million times faster than our neurons can fire.
+[0925.72 -> 0928.60] We're asking a human judge or doctor or pilot
+[0928.60 -> 0931.48] to stare at a screen and have the confidence to say,
+[0931.48 -> 0933.44] I know you have calculated this probability
+[0933.44 -> 0936.44] based on more data than I could read in 10 lifetimes,
+[0936.44 -> 0937.44] but I think you're wrong.
+[0937.44 -> 0940.32] It places an immense burden on human competence.
+[0940.32 -> 0941.48] It does.
+[0941.48 -> 0944.32] And if that human doesn't have the guts
+[0944.32 -> 0947.20] or the ability to overrule the machine,
+[0947.20 -> 0949.76] then all these regulations about oversight,
+[0949.76 -> 0951.04] they just become a rubber stamp.
+[0951.04 -> 0952.96] The law says we are in charge.
+[0952.96 -> 0955.48] The question is, will the technology let us be?
+[0955.48 -> 0957.60] That is the question that we'll define the next decade.
+[0957.60 -> 0960.12] On that curie note, thank you for diving deep with us.
+[0960.12 -> 0961.56] Read the terms of service people.
+[0961.56 -> 0962.76] We'll see you next time.
